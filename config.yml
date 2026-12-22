@@ -60,16 +60,19 @@ params:
     profileMode:
           enabled: true
           title: Suchir Kalra
-          subtitle:  'Hello! I’m Suchir. A <strong><span style="color:#2558b3;">researcher</span></strong> with broad interests across
-  <strong><span style="color:#2558b3;">education</span></strong>, <strong><span style="color:#2558b3;">economic history</span></strong>,
-  <strong><span style="color:#2558b3;">digital humanities</span></strong>, <strong><span style="color:#2558b3;">public policy</span></strong>, <strong><span style="color:#2558b3;">artificial intelligence</span></strong> and <strong><span style="color:#2558b3;">climate change</span></strong>. I graduated from
+          subtitle:  'Hello! I am Suchir, a student in the <strong><span style="color:#2558b3;"><a href="https://www.epog.eu/" style="color:#2558b3; text-decoration:none;">Erasmus Mundus Master in Economic Policies for the Global Bifurcation (EPOG)</a></span></strong> program at the
+  <strong><span style="color:#2558b3;"><a href="https://www.unito.it/" style="color:#2558b3; text-decoration:none;">University of Turin</a></span></strong> and
+  <strong><span style="color:#2558b3;"><a href="https://www.sorbonne-universite.fr/" style="color:#2558b3; text-decoration:none;">Sorbonne University</a></span></strong>,
+  supported as an <strong><span style="color:#2558b3;">Erasmus Mundus Scholar</span></strong> fully funded by the European Commission.
+  Specializing in the <strong><span style="color:#2558b3;">digital economy</span></strong>, <strong><span style="color:#2558b3;">political economy</span></strong>, and
+  <strong><span style="color:#2558b3;">climate economics</span></strong> through a <strong><span style="color:#2558b3;">heterodox</span></strong> lens, I previously graduated from
   <strong><span style="color:#2558b3;"><a href="https://www.ashoka.edu.in/" style="color:#2558b3; text-decoration:none;">Ashoka University</a></span></strong>
-  with a degree in <strong><span style="color:#2558b3;">Economics and Computer Science</span></strong>, and my
-  <a href="/research/"><strong><span style="color:#2558b3;">work</span></strong></a> spans both quantitative and qualitative methods.
-  I’ve conducted research on <strong><span style="color:#2558b3;">AI art</span></strong>, <strong><span style="color:#2558b3;">law and technology</span></strong>,
-  <strong><span style="color:#2558b3;">CAPTCHAs</span></strong>, the <strong><span style="color:#2558b3;">Partition of India</span></strong>,
-  <strong><span style="color:#2558b3;">piezoelectricity</span></strong>, and India’s <strong><span style="color:#2558b3;">education sector</span></strong>.
-  These topics may seem disparate, but they’re connected by my curiosity about how <strong><span style="color:#2558b3;">technology, society, and history</span></strong> interact.
+  in <strong><span style="color:#2558b3;">Economics and Computer Science</span></strong> and taught quantitative methods and data science to undergraduates.
+  My <a href="/research/"><strong><span style="color:#2558b3;">work</span></strong></a> blends quantitative and qualitative methods across
+  <strong><span style="color:#2558b3;">AI art</span></strong>, <strong><span style="color:#2558b3;">platform governance</span></strong>,
+  <strong><span style="color:#2558b3;">state capacity</span></strong>, <strong><span style="color:#2558b3;">CAPTCHAs</span></strong>, the
+  <strong><span style="color:#2558b3;">Partition of India</span></strong>, <strong><span style="color:#2558b3;">piezoelectricity</span></strong>, and
+  <strong><span style="color:#2558b3;">education.</span></strong>All connected by how <strong><span style="color:#2558b3;">technology, society, and history</span></strong> interact.
   When I’m not researching, you’ll find me <strong><span style="color:#2558b3;">reading</span></strong> or performing as a
   <strong><span style="color:#2558b3;">theatre actor</span></strong>. Always excited to talk about ideas—so feel free to reach out!'
           imageUrl: "picture.jpeg"
