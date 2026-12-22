@@ -24,7 +24,7 @@ menu:
           url: social_service/
           weight: 4
         - name: CV
-          url: Resume_Suchir_Kalra_2025.pdf
+          url: Suchir_Kalra_EuropassCV_Dec_2026.pdf
           weight: 5
         - name: Recognition
           url: recognition/
