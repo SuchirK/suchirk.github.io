@@ -83,7 +83,7 @@ params:
             - name: Skills
               url: skills/
             - name: CV
-              url: Resume_Suchir_Kalra_2025.pdf
+              url: Suchir_Kalra_EuropassCV_Dec_2026.pdf
             - name: Social Impact
               url: social_service/
             - name: Recognition
@@ -99,7 +99,7 @@ params:
         - name: LinkedIn
           url: https://www.linkedin.com/in/suchir-kalra/
         - name: CV
-          url: Resume_Suchir_Kalra_2025.pdf
+          url: Suchir_Kalra_EuropassCV_Dec_2026.pdf
 
     assets:
         disableScrollBarStyle: true
